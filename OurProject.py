@@ -2,7 +2,8 @@ import tkinter as tk
 import random as rnd
 import traceback
 from PIL import Image, ImageTk
-
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 Startwindow = tk.Tk()
 Startwindow.geometry("1200x720")
