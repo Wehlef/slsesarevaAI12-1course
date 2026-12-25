@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио Слесарева Олеся ИИ-12/9</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Моё портфолио</h1>
+    <header>
+            <h2>Обо мне</h2>
+            <ul>
+                <li>Слесарева Олеся</li>
+                <li>Студентка 1 курса ИИ-12/9</li>
+                <li>Мои главные предметы - программирование и работа с нейросетями</li>
+            </ul>
+    </header>
+    <section>
+        <h2>Мои навыки в программировании</h2>
+        <ul>
+            <li>Работаю с Github</li>
+            <li>Пишу полезные программы</li>
+            <li>Использую ИИ для получения знаний</li>
+        </ul>
+        <h2>Мои библиотеки</h2>
+        <ul>
+            <li>Для времени и дат - datetime</li>
+            <li>Для визуала и окон - tkinter</li>
+            <li>Для работы с данными - math, random и statistics</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Мои готовые проекты</h2>
+        <p>Калькулятор - моя первая крупная работа</p>
+        <p>Читательский дневник для записей своих книг</p>
+        <p>Анкета в ИИ-клуб - моё введение в Tkinter</p>
+        <p>Наша полноценная игра Potion Craft - самый масштабный проект</p>
+    <img src="https://i.oneme.ru/i?r=B09HQN0Qr3SEKX3_pN3JwZkSp6FAjrjlPI6bA12sMzHcvo33ln6PnKnl2yjYTriE6tUJ-6kOL3ysOgVP3gMYN3hw8oMimwOfkfiw5E6KDlw&expires=1798200170558" alt="Одно из окон программы PotionCraft" width="700">
+    <a href="https://github.com/Wehlef/slsesarevaAI12-1course.git">Ссылка на мой Github</a>
+    </section>
+    
+</body>
+</html>
